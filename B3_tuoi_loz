@@ -1,0 +1,16 @@
+//Nhập vào điểm của sinh viên.Xét xếp loại
+//Nếu điểm >= 8 xếp loại giỏi,nếu điểm >= 6.5 xếp loại khá,nếu điểm >= 5 xếp loại trung bình,nếu điểm < 5 xếp loại yếu
+#include<iostream>
+#include<iomanip>
+using namespace std;
+int main(){
+    int tuoi;
+    cout << "Nhap tuoi sinh vien: ";
+    cin >> tuoi;
+    if(tuoi < 18){
+        cout << "Ban chua du tuoi vi thanh nien" << endl;
+    }else{
+        cout << "Ban da du tuoi vi thanh nien" << endl;
+    }
+    return 0;
+}
